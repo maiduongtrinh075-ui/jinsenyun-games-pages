@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 146 126" fill="none">
+ <title>Jinsenyun Games</title>
+ <g stroke="#29204b" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M14 78C8 26 45 6 77 7C110 8 131 34 130 76" stroke-width="14"/>
+  <path d="M14 78C8 26 45 6 77 7C110 8 131 34 130 76" stroke="#ff8831" stroke-width="5"/>
+  <path d="M37 109C10 105 5 67 33 59C35 45 44 40 54 41C67 17 105 22 112 54C144 61 140 107 112 109C102 121 83 121 71 113C58 122 45 119 37 109Z" fill="#fffef7" stroke-width="7"/>
+  <path d="M12 65Q21 61 26 70L32 91Q34 101 24 105C11 110 6 98 4 83Q1 68 12 65ZM131 62Q120 58 117 69L112 90Q109 100 119 103C132 108 136 97 140 80Q142 66 131 62Z" fill="#ff8330" stroke-width="7"/>
+  <path d="M52 67V73M90 65V71" stroke-width="11"/>
+  <path d="M58 88C64 102 81 99 81 84V78" stroke-width="7"/>
+  <path d="M41 84L46 83M97 81L102 80" stroke="#ff8a81" stroke-width="5"/>
+  <path d="M114 6Q115 22 131 23Q116 25 115 41Q111 27 98 26Q111 22 114 6Z" fill="#ffdf55" stroke-width="5"/>
+ </g>
+</svg>
